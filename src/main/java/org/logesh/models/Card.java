@@ -1,0 +1,41 @@
+package org.logesh.models;
+
+import org.logesh.enums.CardType;
+
+public abstract class Card {
+
+    private final long cardNumber;
+    private final int pin;
+    private final String name;
+    private final CardType cardType;
+    private final String bankName;
+
+    public Card(long cardNumber, int pin, String name, CardType cardType, String bankName) {
+        this.cardNumber = cardNumber;
+        this.pin = pin;
+        this.name = name;
+        this.cardType = cardType;
+        this.bankName = bankName;
+    }
+
+    public long getCardNumber() {
+        return cardNumber;
+    }
+
+    public int getPin() {
+        return pin;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public CardType getCardType() {
+        return cardType;
+    }
+
+    public String getBankName() {
+        return bankName;
+    }
+
+}
